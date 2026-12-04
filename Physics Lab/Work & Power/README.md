@@ -58,5 +58,7 @@ versions can sit side by side without sharing trials.
 
 - Saved under the `workpower-lab-v1` localStorage key, with the theme at `workpower-lab-theme`.
 - Models **PHY1510 Exp 06a – Work and Power**.
+- Lives at `Physics Lab/Work & Power/`; it was moved there from `work-power/` at the repository
+  root.
 - Listed in the site hub (`index.html` at the repository root) as **Work & Power Lab (incline)**.
 - Previously served from `physics/work-power-lab.html`; that path now redirects here.

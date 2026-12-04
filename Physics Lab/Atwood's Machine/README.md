@@ -52,5 +52,7 @@ bar fit one screen height at any desktop size.
 - Models **PHY1510 Exp 07 – Atwood's Machine**. The pulley is drawn oversized so it reads on screen,
   but its rotation and spoke rate follow a real 1-inch radius, and travel is limited to 40–60 cm
   because the masses must be able to move at least 40 cm before the falling one strikes the floor.
+- Lives at `Physics Lab/Atwood's Machine/`; it was moved there from `atwood-machine/` at the
+  repository root.
 - Listed in the site hub (`index.html` at the repository root) as **Atwood's Machine Lab**.
 - Previously served from `physics/atwood-machine.html`; that path now redirects here.

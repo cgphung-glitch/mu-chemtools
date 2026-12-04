@@ -29,5 +29,7 @@ the header and is remembered.
 ## Notes
 
 - Saved under the `circuit-lab-board-v1` localStorage key, with the theme at `circuit-lab-theme`.
+- Lives at `Physics Lab/Circuit Diagram/`; it was moved there from `circuit-diagram/` at the
+  repository root.
 - Listed in the site hub (`index.html` at the repository root) as **Circuit Diagram Builder**.
 - Previously served from `physics/circuit-diagram.html`; that path now redirects here.
