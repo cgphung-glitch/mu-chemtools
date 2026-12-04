@@ -107,5 +107,7 @@ versions can sit side by side without sharing a setup.
 - Saved under the `torque-lab-v1` localStorage key, with the theme at `torque-lab-theme`.
   The student build uses `torque-student-v1` and `torque-student-theme`.
 - Models **PHY1510 Exp 08 – Torques, Equilibrium, and Center of Mass**.
+- Lives at `Physics Lab/Torque Balance/`; it was moved there from `torque-balance/` at the
+  repository root.
 - Listed in the site hub (`index.html` at the repository root) as **Torque Balance Lab**.
 - Previously served from `physics/torque-balance.html`; that path now redirects here.
